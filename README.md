@@ -334,16 +334,3 @@ if __name__ == "__main__":
 ```
 
 ---
-
-#  Final Step (VERY IMPORTANT)
-
-After adding all files:
-
-```bash
-git add .
-git commit -m "final project upload"
-git push
-```
-
----
-
