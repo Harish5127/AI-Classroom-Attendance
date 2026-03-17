@@ -1,17 +1,17 @@
 
 # AI-Based Classroom Attendance System
 
-## 📌 Project Overview
+##  Project Overview
 This project is an AI-based classroom attendance system that uses face recognition to automatically mark student attendance. It reduces manual effort and increases accuracy.
 
 ---
 
-## 🎯 Objective
+##  Objective
 To detect and recognize student faces from a live camera feed and mark attendance automatically.
 
 ---
 
-## ⚙️ Features
+##  Features
 - Face detection using OpenCV
 - Face recognition using AI
 - Automatic attendance marking
@@ -21,7 +21,7 @@ To detect and recognize student faces from a live camera feed and mark attendanc
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - Python
 - OpenCV
 - face_recognition (dlib)
@@ -31,7 +31,7 @@ To detect and recognize student faces from a live camera feed and mark attendanc
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 ```
 
 AI-Classroom-Attendance
@@ -50,7 +50,7 @@ AI-Classroom-Attendance
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ### 1. Install dependencies
 ```
@@ -89,25 +89,20 @@ python app.py
 
 ---
 
-## 📊 Output
+##  Output
 - Attendance is stored in database
 - Dashboard displays attendance
 - CSV export available
 
 ---
 
-## 🎥 Demo Video
-(Add your YouTube link here)
-
----
-
-## 📈 Accuracy
+##  Accuracy
 - Accuracy: ~90–95% under normal lighting conditions
 - Dataset: 20 images per student
 
 ---
 
-## 📌 Future Improvements
+##  Future Improvements
 - Improve accuracy using deep learning
 - Mobile app integration
 - Cloud database support
@@ -115,7 +110,7 @@ python app.py
 
 ---
 
-# 📄 3. requirements.txt
+#  3. requirements.txt
 
 Create file: **requirements.txt**
 
@@ -129,7 +124,7 @@ numpy
 
 ---
 
-# 📄 4. database.py
+#  4. database.py
 
 ```python
 import sqlite3
@@ -153,7 +148,7 @@ print("Database created successfully")
 
 ---
 
-# 📄 5. register_face.py
+#  5. register_face.py
 
 ```python
 import cv2
@@ -193,7 +188,7 @@ print("Face Registered Successfully")
 
 ---
 
-# 📄 6. recognize_attendance.py
+#  6. recognize_attendance.py
 
 ```python
 import face_recognition
@@ -267,7 +262,7 @@ cv2.destroyAllWindows()
 
 ---
 
-# 📄 7. app.py
+#  7. app.py
 
 ```python
 from flask import Flask, render_template
@@ -300,7 +295,7 @@ if __name__ == "__main__":
 
 ---
 
-# 📄 8. templates/dashboard.html
+#  8. templates/dashboard.html
 
 ```html
 <!DOCTYPE html>
@@ -340,7 +335,7 @@ if __name__ == "__main__":
 
 ---
 
-# 🎯 Final Step (VERY IMPORTANT)
+#  Final Step (VERY IMPORTANT)
 
 After adding all files:
 
